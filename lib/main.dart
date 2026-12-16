@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import 'rent_page.dart';
 void main() {
   runApp(const MyApp());
 }
@@ -288,7 +288,7 @@ class _H extends State<HomePage> {
 
   @override
   Widget build(BuildContext context) {
-    List<Widget> pages = [homeContent(), const BookingsPage(), const WalletPage(), const ProfilePage()];
+    List<Widget> pages = [homeContent(), const BookingsPage(), const WalletPage(), const ProfilePage(), RentPage()];
     return Scaffold(
       backgroundColor: const Color(0xFFE8EEF5),
       body: Center(child: Container(constraints: const BoxConstraints(maxWidth: 430), child: SafeArea(child: pages[s]))),
@@ -296,7 +296,7 @@ class _H extends State<HomePage> {
         margin: const EdgeInsets.all(14),
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
         decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(28)),
-        child: Row(mainAxisAlignment: MainAxisAlignment.spaceAround, children: [nav(Icons.home, tr('Home', 'होम'), 0), nav(Icons.calendar_month, tr('Bookings', 'बुकिंग'), 1), nav(Icons.wallet, tr('Wallet', 'वॉलेट'), 2), nav(Icons.person, tr('Profile', 'प्रोफाइल'), 3)]),
+        child: Row(mainAxisAlignment: MainAxisAlignment.spaceAround, children: [nav(Icons.home, tr('Home', 'होम'), 0), nav(Icons.calendar_month, tr('Bookings', 'बुकिंग'), 1), nav(Icons.wallet, tr('Wallet', 'वॉलेट'), 2), nav(Icons.person, tr('Profile', 'प्रोफाइल'), 3), nav(Icons.key, tr('Rent', 'किराया'), 4)]),
       ),
     );
   }
