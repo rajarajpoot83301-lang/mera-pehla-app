@@ -4,7 +4,7 @@ void main() {
   runApp(const MyApp());
 }
 
-String currentLang = 'Hindi';
+String currentLang = 'English';
 String tr(String en, String hi) {
   return currentLang == 'Hindi' ? hi : en;
 }

@@ -86434,7 +86434,7 @@ $.j3=null
 $.mG=null
 $.apv=1
 $.aj2=-9007199254740992
-$.be="Hindi"
+$.be="English"
 $.T7=A.b([],t.s)
 $.aCz=function(){var s=t.N,r=t.z
 return A.b([A.ae(["t","Plumber - Ramesh","s","Bhopal - 4.9 Star","pr","Rs 199","i",B.jR,"c",B.T],s,r),A.ae(["t","Electrician - Suresh","s","Bhopal - Same Day","pr","Rs 249","i",B.o2,"c",B.B],s,r),A.ae(["t","Home Cleaning","s","Bhopal - Deep Cleaning","pr","Rs 999","i",B.jL,"c",B.kt],s,r),A.ae(["t","AC Repair","s","Bhopal - All Brands","pr","Rs 399","i",B.nV,"c",B.uB],s,r),A.ae(["t","City Bus","s","Bhopal - Bus Stand","pr","Rs 20","i",B.jN,"c",B.eL],s,r),A.ae(["t","Auto Rickshaw","s","Bhopal - City Area","pr","Rs 50","i",B.o1,"c",B.B],s,r),A.ae(["t","Taxi - Bhopal to Indore","s","Bhopal - Full Day","pr","Rs 3500","i",B.o5,"c",B.T],s,r),A.ae(["t","Personal Loan","s","Bhopal - 10.5%","pr","Rs 5 Lakh tak","i",B.jK,"c",B.b2],s,r),A.ae(["t","Computer Course - Basic","s","Bhopal - 3 Month","pr","Rs 4999","i",B.o_,"c",B.T],s,r),A.ae(["t","English Speaking","s","Bhopal - Offline","pr","Rs 2999","i",B.jP,"c",B.B],s,r),A.ae(["t","Coding - Flutter","s","Bhopal - Online","pr","Rs 9999","i",B.nZ,"c",B.eL],s,r),A.ae(["t","Construction Labour","s","Bhopal - Daily Wages","pr","Rs 500/day","i",B.jM,"c",B.B],s,r),A.ae(["t","Delivery Boy","s","Bhopal - Bike Must","pr","Rs 12000/mo","i",B.o0,"c",B.T],s,r),A.ae(["t","Sharma General Store","s","Bhopal - Kirana","pr","Open","i",B.jT,"c",B.b2],s,r),A.ae(["t","Gupta Mobile Shop","s","Bhopal - Mobile + Repair","pr","Open","i",B.ob,"c",B.T],s,r),A.ae(["t","2 BHK Flat - Arera Colony","s","Bhopal - 950 sq ft","pr","Rs 45 Lakh","i",B.fX,"c",B.B],s,r)],t.H7)}()
